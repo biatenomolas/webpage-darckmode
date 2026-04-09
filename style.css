@@ -148,3 +148,21 @@ nav{
     border-radius: 50%; /* transforme le carré en cercle */
     object-fit: cover;  /* garde les proportions et remplit le cercle */
 }
+
+/* responsive */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .col-right {
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    .col-right img {
+        width: 150px;
+        height: 150px;
+    }
+}
