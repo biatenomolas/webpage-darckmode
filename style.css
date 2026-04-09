@@ -1,0 +1,150 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box; 
+    font-family: 'Poppins', sans-serif;
+}
+
+:root{
+    --primary-color: #edf2fc;  /* background clair */
+    --secondary-color: #212121; /* texte principal clair */
+    --text-color: #212121;      /* texte par défaut */
+    --text-secondary: #606163;  /* texte secondaire */
+}
+
+body.darkmode{
+    --primary-color: #212121;   /* background sombre */
+    --secondary-color: #edf2fc; /* texte principal sombre */
+    --text-color: #edf2fc;      /* texte principal clair en dark mode */
+    --text-secondary: #aaaaaa;  /* texte secondaire clair */
+}  
+
+body{
+    background-color: var(--primary-color);
+    margin: 0 6%;
+}
+
+nav{
+    line-height: 80px;
+}
+
+.nav-container{
+    display: flex;
+    justify-content: space-between;
+    height: 80px;
+}
+
+.logo{
+    color:var(--secondary-color);
+    font-weight: bold;
+    font-size: 28px;
+}
+
+.logo span{
+    color: #ff4321;
+}   
+
+ .navlinks ul{
+    display: flex;
+    align-items: center;
+    list-style: none;
+ }
+
+.navlinks ul li{
+    margin: 0 15px; 
+}
+
+.navlinks ul li a{
+    color: #606163;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.navlinks ul li a:hover{
+    color: #ff4321;     
+    
+}
+
+.navlinks ul button{
+    width: 60px;
+    height: 30px;
+    background-color: #e6e6e6;
+    border: none;
+    outline: none;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.navlinks ul button span {
+    background-color: #fff;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    display: block;
+    margin-left: 4px;
+    transition: 0.3s;
+}
+
+#togglebtn.active span{
+    margin-left: 31px;
+    background-color: var(--secondary-color);
+}
+
+.hero{
+    width: 100%;
+    height: 79%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.col-left h1{
+    font-size: 60px;
+    color: var(--text-color);
+    margin-bottom: 40px;
+}
+
+.col-left h1 span{
+    color: #ff4321;
+}
+
+.col-left p {
+    color: var(--text-secondary);
+    margin-bottom: 45px;
+    font-size: 18px;
+}
+
+ .col-left a {
+    color: #fff;
+    background-color: #ff4321;
+    text-decoration: none;
+    font-size: 19px;
+    padding: 15px 30px;
+}
+
+.col-right{
+    width: 60%;
+}
+
+.col-right img{
+    width: 550px;
+    position: absolute;
+    right: 50px;
+    bottom: 0;
+}
+
+.col-right img {
+    max-width: 50%; /* jamais dépasser la largeur du conteneur */
+    height: auto;    /* garde les proportions */
+    display: block;  /* supprime les espaces blancs sous l'image */
+    margin: 0 auto;  /* centre horizontalement si nécessaire */
+    position: relative; /* ou absolute si tu veux la coller à un coin */
+    border-radius: 100%; /* rend l'image circulaire */
+}
+
+.col-right img {
+    width: 200px;       /* taille fixe pour que le cercle soit parfait */
+    height: 200px;      /* même que la largeur */
+    border-radius: 50%; /* transforme le carré en cercle */
+    object-fit: cover;  /* garde les proportions et remplit le cercle */
+}

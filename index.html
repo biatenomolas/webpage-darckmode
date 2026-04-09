@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+
+    <nav>
+        <div class="nav-container">
+            <div class="logo">
+                Vues<span>Site</span>
+            </div>
+            <div class="navlinks">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Portfolio</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <button type="button" id="togglebtn"><span></span></button>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="hero">
+
+        <div class="col-left">
+            <h1>I'm <span> Salomon</span> BIATE</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi, quisquam.</p>
+            <a href="#">Download CV</a>
+        </div>
+
+        <div class="col-right">
+           <img src="img/IMG_20250814_091842_472.jpg" alt="user">
+        </div>
+
+    </div>
+
+    <script>
+        var togglebtn = document.getElementById('togglebtn');
+
+        togglebtn.onclick = function() {
+            togglebtn.classList.toggle('active');
+            document.body.classList.toggle('darkmode');
+        }
+    </script>
+    
+</body>
+</html>
